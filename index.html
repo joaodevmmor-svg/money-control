@@ -1,0 +1,27 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1e2029"><title>MONEY CONTROL</title><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{--bg:#0b1830;--c:#142544;--t:#fff;--m:#93a4c3;--a:#2ee6b6;--r:#ff6b7d;--y:#ffc857}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--t);font:15px system-ui,sans-serif;max-width:560px;margin:auto;padding:calc(16px + env(safe-area-inset-top)) 16px 100px}
+h1{font-size:19px}h2{font-size:15px;margin:22px 0 8px}small,.m{color:var(--m)}
+.card{background:var(--c);border-radius:18px;padding:14px;margin-bottom:8px}.hero{background:linear-gradient(130deg,#2ee6b6,#16a9b8);color:#06221f}.hero b{font-size:34px;display:block}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.g .card{margin:0}.row{display:flex;justify-content:space-between;align-items:center;gap:8px}.p{color:var(--a)}.n{color:var(--r)}
+button,input,select,textarea{font:inherit;border:0;border-radius:12px;padding:10px 12px;background:#20355c;color:var(--t)}button{cursor:pointer}.pri{background:var(--a);color:#06221f;font-weight:700}
+input,select,textarea{width:100%;margin:3px 0 9px}.bar{height:8px;background:#20355c;border-radius:9px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--a);transition:width .4s}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:var(--c);padding:8px 4px calc(8px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0;max-width:560px;margin:auto}
+nav button{background:none;font-size:11px;color:var(--m);padding:4px}nav button span{display:block;font-size:20px}nav .on{color:var(--a)}nav .add{background:var(--a);color:#06221f;border-radius:50%;width:56px;height:56px;margin-top:-28px;font-size:28px}
+dialog{background:var(--c);color:var(--t);border:0;border-radius:20px;width:min(94vw,440px);padding:18px;margin:auto}dialog::backdrop{background:#000a}svg{width:100%}
+@media print{nav,button,input,select{display:none}}
+
+:root{--bg:#1e2029;--c:#f4f5f7;--t:#1e2029;--m:#80869a;--a:#35d9a6;--r:#e5526a;--y:#d99a16}
+body{padding-left:0;padding-right:0;padding-bottom:0}header{color:#fff;padding:0 20px 16px}header button{background:#32353f;color:#fff}
+main{background:#fff;border-radius:30px 30px 0 0;padding:20px 18px 110px;min-height:100vh}
+button,input,select,textarea{background:#eceef2;color:var(--t)}.pri{background:linear-gradient(120deg,#4be3a0,#22cbc0);color:#08261f}.p{color:#0f9c78}
+.card{box-shadow:0 1px 0 #e6e8ed}dialog{background:#fff;color:var(--t)}.bar,.bar i{border-radius:9px}.bar{background:#e3e6ec}
+.hero{background:linear-gradient(135deg,#54e59c,#1fc6c4);color:#fff;border-radius:22px;padding:22px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 14px 24px -12px #1fc6c4}.hero b{font-size:36px}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0;text-align:center;font-size:12px}.quick button{display:block;width:100%;aspect-ratio:1.15;font-size:22px;border-radius:18px;margin-bottom:5px}
+nav{background:#fff;box-shadow:0 -6px 20px #0001}nav .on{color:var(--t);font-weight:700}nav button{color:var(--m)}nav .add{background:var(--bg);color:#fff}
+.acts{display:flex;gap:6px;justify-content:flex-end;margin-top:8px}
+</style></head><body>
+<header class="row"><h1>MONEY CONTROL</h1><button id="sy" onclick="sync(true)">☁ Sincronizar</button></header>
+<main id="v"></main><nav id="nv"></nav><dialog id="d"></dialog>
+<script src="app.js"></script></body></html>
